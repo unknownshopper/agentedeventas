@@ -1,210 +1,28 @@
 {
-  "generated_at": "2026-12-08 00:25",
-  "last_updated_at": "2026-12-08 00:25",
+  "generated_at": "2026-12-08 22:17",
+  "last_updated_at": "2026-12-08 22:17",
   "items": [
     {
       "brand": "Nissan",
-      "model": "Frontier",
+      "model": "Insurance® Seguros",
+      "trim": "",
+      "price": 200000,
+      "currency": "MXN",
+      "source_name": "nissandeportiva.com.mx",
+      "source_url": "https://www.nissandeportiva.com.mx/comprar/credi-nissan/nissan-insurance",
+      "images": [
+        "https://irp.cdn-website.com/f43cb872/dms3rep/multi/opt/Dan-os+Materiales+-+D.jpg.ximg.l_12_m.smart-1920w.jpg"
+      ]
+    },
+    {
+      "brand": "Nissan",
+      "model": "Deportiva Agencia Nissan en Villahermosa",
       "trim": "",
       "price": null,
       "currency": "MXN",
       "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-frontier",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Frontier/2023/nissan-frontier-hero-banner.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Frontier Pro PHEV",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-frontier-pro-phev",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/frontier_pro_phev/2027/nissan-frontier_pro_phev-banner.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Frontier V6 Pro-4x",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-frontier-v6-pro-4x.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Frontier_V6_PRO-4X/2026/Nissan-Frontier-V6-PRO-4X-nombre.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Kait",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-kait",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Kait/2027/Nissan-Kait-Banner.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Kicks 2026",
-      "trim": "",
-      "price": 470990,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-kicks",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Kicks/2026/Kicks-2026-hero-d.webp"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Kicks Play e-POWER",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-kicks-e-power",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Kicks-e-power/2024/nissan-kicks-play-e-POWER.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Magnite",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-magnite.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Magnite/2026/nissan-2026-magnite_dark-negro_overview-hero-d.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "March",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-march.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/March/2026/march2026_hero_banner.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "NP300",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-np300.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/NP300/2023/nissan-np300-hero-banner.png"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Urvan",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-nv350-urvan.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/NV350/2025/issan-NV350-Urvan-banner-hero1.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Pathfinder",
-      "trim": "",
-      "price": 1121900,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-pathfinder.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Pathfinder/2026/nissan-2025-pathfinder_platinum_4wd-rojo_burdeos_bitono-negro-exterior-herobanner_running_carretera-d__1_.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Sentra",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-sentra.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/2026/modelos/sentra/overview/nissan-2026-sentra_lava-orange_overview-hero-d.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "V-Drive",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-v-drive.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/V-Drive/2026/V-Drive-Banner.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Versa",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-versa.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/2026/modelos/versa/nissan-2026-versa-red-overview-hero-d.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "X-Trail e-Power",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-x-trail-e-power.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/X-Trail-e-POWER/2027/x-trail-e-power-Banner.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "X-Trail",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-x-trail.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/X-Trail/2027/Nissan-X-Trail-Banner.jpg"
-      ]
-    },
-    {
-      "brand": "Nissan",
-      "model": "Z",
-      "trim": "",
-      "price": null,
-      "currency": "MXN",
-      "source_name": "nissandeportiva.com.mx",
-      "source_url": "https://www.nissandeportiva.com.mx/nissan-z.html",
-      "images": [
-        "https://www.nissandeportiva.com.mx/static/agency-go-virtual/Nissan/Z/2026/Nissan-Z-Banner.jpg"
-      ]
+      "source_url": "https://www.nissandeportiva.com.mx/vehiculos/nissan-x-trail-2027",
+      "images": []
     }
   ]
 }
